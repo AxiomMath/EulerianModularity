@@ -1,0 +1,33 @@
+/-
+Assembled by AxiomProver.
+-/
+module
+
+public import EulerianModularity.QSeries.Defs
+public import EulerianModularity.QSeries.Pochhammer
+public import EulerianModularity.QSeries.Rectangle
+public import EulerianModularity.QSeries.JacobiProduct
+public import EulerianModularity.QSeries.Holomorphic
+public import EulerianModularity.Durfee.MeanSquare
+public import EulerianModularity.Durfee.Modularity
+public import EulerianModularity.Durfee.Eta
+public import EulerianModularity.Durfee.PartitionCount
+public import EulerianModularity.Durfee.DurfeeSquare
+public import EulerianModularity.Durfee.DurfeeExample
+public import EulerianModularity.Durfee.RankSeries
+public import EulerianModularity.Lattice.Profile
+public import EulerianModularity.Lattice.Determinant
+public import EulerianModularity.Lattice.Laplacian
+public import EulerianModularity.Lattice.EulerMaclaurin
+public import EulerianModularity.Lattice.Limit
+public import EulerianModularity.RogersRamanujan.Gaussian
+public import EulerianModularity.RogersRamanujan.GapPartitions
+public import EulerianModularity.RogersRamanujan.GapMonotone
+public import EulerianModularity.RogersRamanujan.GapCount
+public import EulerianModularity.RogersRamanujan.Schur
+public import EulerianModularity.RogersRamanujan.Bilateral
+public import EulerianModularity.RogersRamanujan.ComplexProducts
+public import EulerianModularity.RogersRamanujan.SchurIncrement
+public import EulerianModularity.RogersRamanujan.ThetaInversion
+public import EulerianModularity.RogersRamanujan.VectorModular
+public import EulerianModularity.RogersRamanujan.Modularity
